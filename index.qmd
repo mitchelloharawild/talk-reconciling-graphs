@@ -18,6 +18,7 @@ author: "Mitchell O'Hara-Wild"
 citation:
   event-title: "ISF 2023"
   event-place: "Charlottesville, VA, USA"
+image: preview.jpg
 slides-hub:
   slug: reconciling-graphs
   video: https://www.youtube.com/watch?v=FBM-nEbeHTw
