@@ -20,6 +20,7 @@ citation:
   event-place: "Charlottesville, VA, USA"
 slides-hub:
   slug: reconciling-graphs
+  video: https://www.youtube.com/watch?v=FBM-nEbeHTw
 ---
 
 ```{r}
